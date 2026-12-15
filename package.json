@@ -1,0 +1,18 @@
+{
+  "name": "loeiermachines-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Loeiermachines community & FiveM GTA RP all-rounder Discord bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node check.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
